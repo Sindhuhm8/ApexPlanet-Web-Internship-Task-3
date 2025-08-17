@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pastel Weather App</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>🌤 Weather in India</h1>
+    <p>Real-time data with pastel aesthetic ✨</p>
+  </header>
+
+  <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Enter Indian city">
+    <button onclick="searchWeather()">Search</button>
+  </div>
+
+  <!-- Weather Card -->
+  <div id="weatherCard" class="weather-card hidden">
+    <h2 id="cityName"></h2>
+    <img id="weatherIcon" alt="Weather Icon">
+    <p id="temperature"></p>
+    <p id="description"></p>
+    <p id="extra"></p>
+  </div>
+
+  <!-- Forecast Section -->
+  <section id="forecast" class="forecast hidden">
+    <h3>5-Day Forecast</h3>
+    <div id="forecastGrid"></div>
+  </section>
+
+  <!-- Error -->
+  <div id="error" class="error hidden"></div>
+
+  <footer>
+    <p>🌸 Built for ApexPlanet Internship — Powered by OpenWeatherMap</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
